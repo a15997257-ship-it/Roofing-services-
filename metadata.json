@@ -1,0 +1,8 @@
+{
+  "name": "LONDON TRADITIONAL ROOFING",
+  "description": "London Traditional Roofing – Expert roofing installations, traditional slate and clay roofing, flat roofs, lead flashings, guttering, and 24-hour roof repairs across London.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
